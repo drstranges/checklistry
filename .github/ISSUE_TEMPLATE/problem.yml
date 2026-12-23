@@ -1,0 +1,29 @@
+name: Report a problem
+description: Something in Checklistry does not work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This issue will be public. Do not attach backup files or private checklist content.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the steps that led to the problem and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in Settings under About.
+      placeholder: Version 1.0.0 · Build 2
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and system version
+      placeholder: Pixel 8, Android 16
+    validations:
+      required: true

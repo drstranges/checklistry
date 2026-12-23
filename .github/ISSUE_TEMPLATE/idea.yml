@@ -1,0 +1,11 @@
+name: Suggest an improvement
+description: Share an idea for Checklistry.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do?
+      description: Describe the task and what makes it difficult today.
+    validations:
+      required: true
